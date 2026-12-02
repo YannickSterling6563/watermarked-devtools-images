@@ -1,0 +1,19 @@
+# watermarked-devtools-images
+
+> A small Python publish path that watermarks developer-tool images and returns a signed file link.
+
+## What this repository proves
+
+User outcome: Publishes an attributable image and returns its signed download URL in one typed workflow.
+Use case: release image watermarking
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.image.watermark`
+
+Infrai capabilities used: image.watermark, storage.bucket.create, storage.object.presign
+Runnable entry points: see README.md
+Verification sources: `tests/test_watermark_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
